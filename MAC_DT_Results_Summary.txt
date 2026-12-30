@@ -1,0 +1,29 @@
+MAC-DT — ICETE 2027 RESEARCH RESULTS SUMMARY
+Metacognitive Agentic AI-Driven Digital Twins for Risk-Aware Autonomous
+Predictive Maintenance in Industrial Cyber-Physical Systems
+
+VENUE: ICETE 2027 (UK, icete.org.uk), 18-19 Feb 2027 online.
+Full-paper deadline 10 Jan 2027 23:59 UK; main body 8,000-25,000 words;
+abstract <=200 words; double-blind DOCX + PDF; AI disclosure included.
+
+LATEST DATASET: DLR 2026 needle-bearing run-to-failure (Zenodo
+10.5281/zenodo.20742913), Tests 4/6/7/8, 8 bearings, 980 snapshots.
+BENCHMARK: XJTU-SY, 15 bearings, 2,291 subsampled snapshots used.
+
+HEADLINE RESULTS (unseen-asset grouped evaluation)
+DLR leave-one-bearing-out : Hybrid MAE 5.20 h, log-MAE 0.331,
+  90% interval coverage 90.5%, horizon AUC 0.866.
+DLR leave-one-test-out (strict stress): Hybrid MAE 14.91 h,
+  log-MAE 1.021 — reported honestly as weak
+  unseen-experiment generalisation with only four heterogeneous tests.
+XJTU-SY grouped 5-fold    : Hybrid MAE 5.66 h, log-MAE 0.759,
+  coverage 70.7%, horizon AUC 0.753.
+Supervisor (DLR corruption): clean false referral 1.1%,
+  corrupted referral 18.3%,
+  incorrect automatic 2.2% with supervision vs
+  2.2% without.
+Decision replay DLR: B5 risk-only cost/asset 300.0,
+  B7 MAC-DT 318.9 (simulated costs, see manuscript).
+
+Agents are deterministic Python; no external LLM is used.
+Full numbers: results/results_summary.json, tables/, figures/.
